@@ -1,13 +1,6 @@
 <div align="center">
-  <h1>👨‍💻 Hey, I'm Edgar Bizarro! Welcome to my Dev Space 🚀</h1>
+  <h1>👨‍💻 Hey, I'm Edgar Bizarro!</h1>
   <p>Crafting web applications with Laravel, Livewire, and modern tech stacks.</p>
-</div>
-
----
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=edgarbizarro&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=edgarbizarro&layout=compact&langs_count=8&theme=tokyonight"/>
 </div>
 
 ---
@@ -20,6 +13,7 @@
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-B7410E?style=for-the-badge&logo=rust&logoColor=white)
 
 **Front-end:**
 
@@ -28,6 +22,8 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
+![Tailwind](https://img.shields.io/badge/Tailwind-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=4FC08D)
+
 
 **Banco de Dados:**
 
